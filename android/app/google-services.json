@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "170174592289",
+    "project_id": "aimobiletutor",
+    "storage_bucket": "aimobiletutor.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:170174592289:android:5770a6e0c4318f53737a60",
+        "android_client_info": {
+          "package_name": "com.aimobiletutor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtQAPfGocryf6NnOK5VQFOG_HVz1_auPE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
